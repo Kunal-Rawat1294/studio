@@ -4,7 +4,7 @@ import { categories, faqs, languages } from '@/lib/placeholder-data';
 import { cn } from '@/lib/utils';
 import { Filter, Search } from 'lucide-react';
 import { useSearchParams } from 'next/navigation';
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { LanguageSelector } from './language-selector';
 import { Badge } from './ui/badge';
 import { Button } from './ui/button';
@@ -12,7 +12,7 @@ import { Input } from './ui/input';
 import { ScrollArea } from './ui/scroll-area';
 import { Separator } from './ui/separator';
 
-export function FaqSidebar() {
+function FaqSidebarComponent() {
   const searchParams = useSearchParams();
   const lang = searchParams.get('lang') || 'en';
   const [searchTerm, setSearchTerm] = useState('');
@@ -110,4 +110,26 @@ export function FaqSidebar() {
       </ScrollArea>
     </div>
   );
+}
+
+export function FaqSidebar() {
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  if (!isClient) {
+    // You can render a placeholder or loading state here on the server.
+    return (
+        <div className="flex flex-col h-full bg-background dark:bg-card">
+            <header className="p-4 border-b">
+                <h1 className="text-xl font-bold font-headline text-foreground">FAQ Chat</h1>
+                <p className="text-sm text-muted-foreground">Student Help Center</p>
+            </header>
+        </div>
+    );
+  }
+
+  return <FaqSidebarComponent />;
 }
