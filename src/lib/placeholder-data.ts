@@ -3,9 +3,9 @@ import { type FaqItem } from './types';
 export const languages = [
   { value: 'en', label: 'English' },
   { value: 'hi', label: 'हिन्दी' },
-  { value: 'es', label: 'Español' },
-  { value: 'fr', label: 'Français' },
-  { value: 'de', label: 'Deutsch' },
+  { value: 'te', label: 'తెలుగు' },
+  { value: 'ta', label: 'தமிழ்' },
+  { value: 'kn', label: 'ಕನ್ನಡ' },
 ];
 
 export const categories = [
@@ -29,24 +29,24 @@ export const faqs: FaqItem[] = [
         answer: 'The deadline for the SIH 2025 scholarship is September 30, 2025. Make sure to submit all required documents online before this date.',
       },
       {
-        language: 'es',
-        question: '¿Cuándo es la fecha límite para la solicitud de beca?',
-        answer: 'La fecha límite para la beca SIH 2025 es el 30 de septiembre de 2025. Asegúrese de enviar todos los documentos requeridos en línea antes de esta fecha.',
-      },
-      {
         language: 'hi',
         question: 'छात्रवृत्ति आवेदन की अंतिम तिथि कब है?',
         answer: 'SIH 2025 छात्रवृत्ति के लिए अंतिम तिथि 30 सितंबर, 2025 है। सुनिश्चित करें कि इस तिथि से पहले सभी आवश्यक दस्तावेज़ ऑनलाइन जमा कर दें।',
       },
       {
-        language: 'fr',
-        question: "Quelle est la date limite de demande de bourse?",
-        answer: "La date limite pour la bourse SIH 2025 est le 30 septembre 2025. Assurez-vous de soumettre tous les documents requis en ligne avant cette date.",
+        language: 'te',
+        question: 'స్కాలర్‌షిప్ దరఖాస్తుకు చివరి తేదీ ఎప్పుడు?',
+        answer: 'SIH 2025 స్కాలర్‌షిప్ కోసం చివరి తేదీ సెప్టెంబర్ 30, 2025. ఈ తేదీకి ముందు అవసరమైన అన్ని పత్రాలను ఆన్‌లైన్‌లో సమర్పించాలని నిర్ధారించుకోండి.',
       },
       {
-        language: 'de',
-        question: 'Wann ist die Bewerbungsfrist für das Stipendium?',
-        answer: 'Die Frist für das SIH 2025 Stipendium ist der 30. September 2025. Stellen Sie sicher, dass Sie alle erforderlichen Unterlagen vor diesem Datum online einreichen.',
+        language: 'ta',
+        question: 'கல்வி உதவித்தொகை விண்ணப்பத்திற்கான கடைசி தேதி எப்போது?',
+        answer: 'SIH 2025 கல்வி உதவித்தொகைக்கான கடைசி தேதி செப்டம்பர் 30, 2025. இந்த தேதிக்கு முன்னர் தேவையான அனைத்து ஆவணங்களையும் ஆன்லைனில் சமர்ப்பிக்கவும்.',
+      },
+      {
+        language: 'kn',
+        question: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿಯ ಅಂತಿಮ ದಿನಾಂಕ ಯಾವಾಗ?',
+        answer: 'ಎಸ್‌ಐಎಚ್ 2025 ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಕೊನೆಯ ದಿನಾಂಕ ಸೆಪ್ಟೆಂಬರ್ 30, 2025. ಈ ದಿನಾಂಕದ ಮೊದಲು ಅಗತ್ಯವಿರುವ ಎಲ್ಲಾ ದಾಖಲೆಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಸಲ್ಲಿಸುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.',
       },
     ],
   },
@@ -61,24 +61,24 @@ export const faqs: FaqItem[] = [
         answer: 'Applicants must be full-time students with a minimum GPA of 3.0. Please refer to the official notice #E-101 for detailed criteria.',
       },
       {
-        language: 'es',
-        question: '¿Cuáles son los criterios de elegibilidad para la beca?',
-        answer: 'Los solicitantes deben ser estudiantes a tiempo completo con un GPA mínimo de 3.0. Consulte el aviso oficial #E-101 para conocer los criterios detallados.',
-      },
-      {
         language: 'hi',
         question: 'छात्रवृत्ति के लिए पात्रता मानदंड क्या हैं?',
         answer: 'आवेदक न्यूनतम 3.0 GPA के साथ पूर्णकालिक छात्र होने चाहिए। विस्तृत मानदंडों के लिए कृपया आधिकारिक सूचना #E-101 देखें।',
       },
-       {
-        language: 'fr',
-        question: "Quels sont les critères d'éligibilité pour la bourse?",
-        answer: "Les candidats doivent être des étudiants à temps plein avec une moyenne pondérée cumulative minimale de 3.0. Veuillez vous référer à l'avis officiel #E-101 pour les critères détaillés.",
+      {
+        language: 'te',
+        question: 'స్కాలర్‌షిప్ కోసం అర్హత ప్రమాణాలు ఏమిటి?',
+        answer: 'దరఖాస్తుదారులు కనీసం 3.0 GPAతో పూర్తి-సమయం విద్యార్థులు అయి ఉండాలి. దయచేసి వివరణాత్మక ప్రమాణాల కోసం అధికారిక నోటీసు #E-101ని చూడండి.',
       },
       {
-        language: 'de',
-        question: 'Was sind die Zulassungskriterien für das Stipendium?',
-        answer: 'Bewerber müssen Vollzeitstudenten mit einem Notendurchschnitt von mindestens 3,0 sein. Detaillierte Kriterien finden Sie in der offiziellen Mitteilung #E-101.',
+        language: 'ta',
+        question: 'கல்வி உதவித்தொகைக்கான தகுதி நிபந்தனைகள் என்ன?',
+        answer: 'விண்ணப்பதாரர்கள் குறைந்தபட்சம் 3.0 GPA உடன் முழுநேர மாணவர்களாக இருக்க வேண்டும். விரிவான நிபந்தனைகளுக்கு அதிகாரப்பூர்வ அறிவிப்பு #E-101 ஐப் பார்க்கவும்.',
+      },
+      {
+        language: 'kn',
+        question: 'ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಹತಾ ಮಾನದಂಡಗಳೇನು?',
+        answer: 'ಅರ್ಜಿದಾರರು ಕನಿಷ್ಠ 3.0 GPA ಹೊಂದಿರುವ ಪೂರ್ಣಾವಧಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಾಗಿರಬೇಕು. ವಿವರವಾದ ಮಾನದಂಡಗಳಿಗಾಗಿ ದಯವಿಟ್ಟು ಅಧಿಕೃತ ಸೂಚನೆ #E-101 ಅನ್ನು ನೋಡಿ.',
       },
     ],
   },
@@ -93,24 +93,24 @@ export const faqs: FaqItem[] = [
         answer: 'You will need to submit your academic transcripts, a letter of recommendation, and a personal statement. All documents must be in PDF format.',
       },
       {
-        language: 'es',
-        question: '¿Qué documentos se requieren para la solicitud?',
-        answer: 'Deberá presentar sus expedientes académicos, una carta de recomendación y una declaración personal. Todos los documentos deben estar en formato PDF.',
-      },
-      {
         language: 'hi',
         question: 'आवेदन के लिए कौन से दस्तावेज़ आवश्यक हैं?',
         answer: 'आपको अपनी शैक्षणिक प्रतिलेख, एक सिफारिश पत्र और एक व्यक्तिगत विवरण जमा करना होगा। सभी दस्तावेज़ PDF प्रारूप में होने चाहिए।',
       },
       {
-        language: 'fr',
-        question: 'Quels documents sont requis pour la candidature?',
-        answer: 'Vous devrez soumettre vos relevés de notes, une lettre de recommandation et une déclaration personnelle. Tous les documents doivent être au format PDF.',
+        language: 'te',
+        question: 'దరఖాస్తుకు ఏ పత్రాలు అవసరం?',
+        answer: 'మీరు మీ అకడమిక్ ట్రాన్స్‌క్రిప్ట్‌లు, సిఫార్సు లేఖ మరియు వ్యక్తిగత ప్రకటనను సమర్పించాలి. అన్ని పత్రాలు PDF ఫార్మాట్‌లో ఉండాలి.',
       },
       {
-        language: 'de',
-        question: 'Welche Unterlagen sind für die Bewerbung erforderlich?',
-        answer: 'Sie müssen Ihre akademischen Zeugnisse, ein Empfehlungsschreiben und ein persönliches Anschreiben einreichen. Alle Dokumente müssen im PDF-Format vorliegen.',
+        language: 'ta',
+        question: 'விண்ணப்பத்திற்கு என்ன ஆவணங்கள் தேவை?',
+        answer: 'உங்கள் கல்விப் பதிவுகள், ஒரு பரிந்துரைக் கடிதம் மற்றும் ஒரு தனிப்பட்ட அறிக்கையை நீங்கள் சமர்ப்பிக்க வேண்டும். அனைத்து ஆவணங்களும் PDF வடிவத்தில் இருக்க வேண்டும்.',
+      },
+      {
+        language: 'kn',
+        question: 'ಅರ್ಜಿಗೆ ಯಾವ ದಾಖಲೆಗಳು ಬೇಕಾಗುತ್ತವೆ?',
+        answer: 'ನಿಮ್ಮ ಶೈಕ್ಷಣಿಕ ಪ್ರತಿಗಳು, ಶಿಫಾರಸು ಪತ್ರ ಮತ್ತು ವೈಯಕ್ತಿಕ ಹೇಳಿಕೆಯನ್ನು ನೀವು ಸಲ್ಲಿಸಬೇಕಾಗುತ್ತದೆ. ಎಲ್ಲಾ ದಾಖಲೆಗಳು ಪಿಡಿಎಫ್ ರೂಪದಲ್ಲಿರಬೇಕು.',
       },
     ],
   },
@@ -125,24 +125,24 @@ export const faqs: FaqItem[] = [
             answer: 'All recent notices and updates are posted on the main university portal under the "Announcements" section. Please check there regularly for new information.'
         },
         {
-            language: 'es',
-            question: '¿Dónde puedo encontrar los últimos avisos?',
-            answer: 'Todos los avisos y actualizaciones recientes se publican en el portal principal de la universidad en la sección "Anuncios". Por favor, revise allí regularmente para obtener nueva información.'
-        },
-        {
             language: 'hi',
             question: 'नवीनतम सूचनाएं कहां मिलेंगी?',
             answer: 'सभी हालिया सूचनाएं और अपडेट मुख्य विश्वविद्यालय पोर्टल पर "घोषणाएं" अनुभाग के तहत पोस्ट किए जाते हैं। नई जानकारी के लिए कृपया वहां नियमित रूप से जांच करें।'
         },
         {
-            language: 'fr',
-            question: 'Où puis-je trouver les derniers avis?',
-            answer: 'Tous les avis et mises à jour récents sont publiés sur le portail principal de l\'université dans la section "Annonces". Veuillez y consulter régulièrement pour de nouvelles informations.'
+            language: 'te',
+            question: 'తాజా నోటీసులను నేను ఎక్కడ కనుగొనగలను?',
+            answer: '"ప్రకటనలు" విభాగం కింద ప్రధాన విశ్వవిద్యాలయ పోర్టల్‌లో అన్ని ఇటీవలి నోటీసులు మరియు నవీకరణలు పోస్ట్ చేయబడతాయి. దయచేసి కొత్త సమాచారం కోసం అక్కడ క్రమం తప్పకుండా తనిఖీ చేయండి.'
         },
         {
-            language: 'de',
-            question: 'Wo finde ich die neuesten Bekanntmachungen?',
-            answer: 'Alle aktuellen Bekanntmachungen und Updates werden auf dem Hauptportal der Universität im Bereich "Ankündigungen" veröffentlicht. Bitte überprüfen Sie diesen Bereich regelmäßig auf neue Informationen.'
+            language: 'ta',
+            question: 'சமீபத்திய அறிவிப்புகளை நான் எங்கே காணலாம்?',
+            answer: 'அனைத்து சமீபத்திய அறிவிப்புகள் மற்றும் புதுப்பிப்புகள் பிரதான பல்கலைக்கழக இணையதளத்தில் "அறிவிப்புகள்" பிரிவின் கீழ் வெளியிடப்படுகின்றன. புதிய தகவல்களுக்கு அங்கு தவறாமல் சரிபார்க்கவும்.'
+        },
+        {
+            language: 'kn',
+            question: 'ನಾನು ಇತ್ತೀಚಿನ ಸೂಚನೆಗಳನ್ನು ಎಲ್ಲಿ ಕಂಡುಹಿಡಿಯಬಹುದು?',
+            answer: 'ಎಲ್ಲಾ ಇತ್ತೀಚಿನ ಸೂಚನೆಗಳು ಮತ್ತು ನವೀಕರಣಗಳನ್ನು ಮುಖ್ಯ ವಿಶ್ವವಿದ್ಯಾಲಯ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ "ಘೋಷಣೆಗಳು" ವಿಭಾಗದ ಅಡಿಯಲ್ಲಿ ಪೋಸ್ಟ್ ಮಾಡಲಾಗಿದೆ. ಹೊಸ ಮಾಹಿತಿಗಾಗಿ ದಯವಿಟ್ಟು ಅಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ.'
         }
     ]
   }
