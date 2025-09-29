@@ -1,7 +1,7 @@
 'use client';
 
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   Select,
   SelectContent,
@@ -16,7 +16,7 @@ type Language = {
   label: string;
 };
 
-export function LanguageSelector({ languages }: { languages: Language[] }) {
+function LanguageSelectorComponent({ languages }: { languages: Language[] }) {
   const searchParams = useSearchParams();
   const pathname = usePathname();
   const { replace } = useRouter();
@@ -45,4 +45,19 @@ export function LanguageSelector({ languages }: { languages: Language[] }) {
       </Select>
     </div>
   );
+}
+
+
+export function LanguageSelector({ languages }: { languages: Language[] }) {
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  if (!isClient) {
+    return null;
+  }
+
+  return <LanguageSelectorComponent languages={languages} />;
 }
