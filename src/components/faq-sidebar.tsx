@@ -1,3 +1,4 @@
+
 'use client';
 
 import { categories, faqs, languages } from '@/lib/placeholder-data';
@@ -12,7 +13,11 @@ import { Input } from './ui/input';
 import { ScrollArea } from './ui/scroll-area';
 import { Separator } from './ui/separator';
 
-function FaqSidebarComponent() {
+interface FaqSidebarComponentProps {
+  onFaqSelect: (question: string) => void;
+}
+
+function FaqSidebarComponent({ onFaqSelect }: FaqSidebarComponentProps) {
   const searchParams = useSearchParams();
   const lang = searchParams.get('lang') || 'en';
   const [searchTerm, setSearchTerm] = useState('');
@@ -98,6 +103,7 @@ function FaqSidebarComponent() {
             <div
               key={faq.id}
               className="p-3 rounded-lg hover:bg-secondary cursor-pointer"
+              onClick={() => onFaqSelect(faq.displayQuestion || '')}
             >
               <p className="font-medium text-sm text-foreground">{faq.displayQuestion}</p>
               <Badge variant="outline" className="mt-2 capitalize">{faq.category}</Badge>
@@ -112,7 +118,11 @@ function FaqSidebarComponent() {
   );
 }
 
-export function FaqSidebar() {
+interface FaqSidebarProps {
+  onFaqSelect: (question: string) => void;
+}
+
+export function FaqSidebar({ onFaqSelect }: FaqSidebarProps) {
   const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
@@ -131,5 +141,5 @@ export function FaqSidebar() {
     );
   }
 
-  return <FaqSidebarComponent />;
+  return <FaqSidebarComponent onFaqSelect={onFaqSelect} />;
 }

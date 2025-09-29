@@ -1,3 +1,4 @@
+
 'use client';
 
 import { getAiAnswer } from '@/lib/actions';
@@ -11,9 +12,13 @@ import { Button } from './ui/button';
 import { ScrollArea } from './ui/scroll-area';
 import { Textarea } from './ui/textarea';
 
-export function ChatInterface() {
+interface ChatInterfaceProps {
+  input: string;
+  setInput: (input: string) => void;
+}
+
+export function ChatInterface({ input, setInput }: ChatInterfaceProps) {
   const [messages, setMessages] = useState<Message[]>([]);
-  const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const searchParams = useSearchParams();
   const lang = searchParams.get('lang') || 'en';
