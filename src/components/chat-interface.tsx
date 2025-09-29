@@ -11,6 +11,7 @@ import { ChatMessage } from './chat-message';
 import { Button } from './ui/button';
 import { ScrollArea } from './ui/scroll-area';
 import { Textarea } from './ui/textarea';
+import { SidebarTrigger } from './ui/sidebar';
 
 interface ChatInterfaceProps {
   input: string;
@@ -37,7 +38,7 @@ export function ChatInterface({ input, setInput }: ChatInterfaceProps) {
   useEffect(() => {
     scrollToBottom();
   }, [messages]);
-  
+
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!input.trim() || isLoading) return;
@@ -89,10 +90,14 @@ export function ChatInterface({ input, setInput }: ChatInterfaceProps) {
 
   return (
     <div className="flex flex-col h-screen bg-background">
+      <header className="flex items-center gap-4 p-4 border-b">
+        <SidebarTrigger />
+        <h2 className="text-lg font-semibold">Chat</h2>
+      </header>
       <ScrollArea className="flex-1 p-4 md:p-6" ref={scrollAreaRef}>
         <div className="max-w-3xl mx-auto w-full space-y-6">
           {messages.length === 0 ? (
-            <div className="flex flex-col items-center justify-center h-[calc(100vh-150px)] text-center">
+            <div className="flex flex-col items-center justify-center h-[calc(100vh-220px)] text-center">
                 <div className="p-4 rounded-full bg-primary/10 mb-4">
                     <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary"><path d="M12 22a10 10 0 0 0 10-10H2a10 10 0 0 0 10 10Z"/><path d="M12 2a10 10 0 0 0-10 10h20A10 10 0 0 0 12 2Z"/><path d="M12 12a4 4 0 0 0 0 0Z"/></svg>
                 </div>
